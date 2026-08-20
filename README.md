@@ -1,2 +1,2 @@
 # Cafe-Sales-Analysis
-Cafe sales data analysis using Python, SQL and Power BI to identify sales trends, customer behavior and business insights.
+Interactive Sales Dashboard case study analyzing sales performance, revenue trends, product categories, customer segments, and key business KPIs to generate actionable insights using data visualization.
